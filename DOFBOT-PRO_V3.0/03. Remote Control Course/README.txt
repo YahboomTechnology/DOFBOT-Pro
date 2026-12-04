@@ -1,0 +1,1 @@
+Note: The building blocks used in this chapter's examples are 30*30*30mm small square building blocks.
