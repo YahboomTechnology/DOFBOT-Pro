@@ -1,0 +1,4 @@
+V1.0 — November 2024: Initial product launch
+V1.1 — April 2025: Upgrade to Orin NANO SUPER / Orin NX SUPER
+V2.0 — December 2025: Integration of large language models (LLMs)
+V3.0 — December 2026: Removal of content related to Jetson NANO B01
